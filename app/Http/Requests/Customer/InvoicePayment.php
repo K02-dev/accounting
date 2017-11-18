@@ -24,7 +24,6 @@ class InvoicePayment extends Request
     public function rules()
     {
         return [
-            'invoice_id' => 'required|integer',
             'payment_method' => 'required|string',
         ];
     }
