@@ -80,7 +80,7 @@ class IncomeExpenseSummary extends Controller
 
             $compares['expense'][0][$dates[$j]] = array(
                 'category_id' => 0,
-                'name' => trans_choice('general.invoices', 1),
+                'name' => trans_choice('general.bills', 1),
                 'amount' => 0,
                 'currency_code' => setting('general.default_currency'),
                 'currency_rate' => 1
